@@ -1,0 +1,142 @@
+* 
+    {box-sizing: border-box;}
+
+body
+    {
+        margin: 0;
+        font-family: arial;
+    }
+
+.header
+    {
+        overflow: hidden;
+        background-color: aqua;
+        padding: 20px 20px;
+    }
+
+.header a
+    {
+        float: left;
+        text-align: center;
+        padding: 15px;
+        text-decoration: none;
+        color: black;
+        font-size: 18pt;
+        line-height: 25px;
+        border-radius: 5px;
+    }
+
+.header a:hover
+    {
+        background-color: lime;
+        color: hotpink;
+    }
+
+.header-right
+    {
+        float:right;
+    }
+
+
+
+h6
+    {
+        font-size:24pt;
+        color:chocolate;
+    }
+
+div.hijau
+    {
+        color: green;
+        font-family: tahoma;
+        margin-left: 50px;
+    }
+
+/* boxes */
+
+.box-a
+    {   
+        width: 25%;
+        height: 300px;
+        background-color: khaki;
+        float: left;
+        padding: 20px;
+    }
+
+.box-b
+    {
+        width: 25%;
+        height: 300px;
+        background-color: aquamarine;
+        float: left;
+        padding: 20px;
+    }
+
+.box-c
+    {
+        width: 25%;
+        height: 300px;
+        background-color: khaki;
+        float: left;
+        padding: 20px;
+    }
+
+.box-d
+    {
+        width: 25%;
+        height: 300px;
+        background-color: aquamarine;
+        float: left;
+        padding: 20px;
+    }
+
+.col-a
+    {
+        width: 30%;
+        height: 300px;
+        background-color: chartreuse;
+        padding: 20px;
+    }
+
+.col-b
+    {
+        width: 70%;
+        height: 300px;
+        background-color: cornflowerblue;
+        padding: 20px;
+    }   
+
+table,tr,td,th
+    {
+        border-collapse: collapse;
+        border: 1px solid black;
+        padding: 10px;
+    }
+
+.table-holder
+    {   
+        margin: auto;
+        width: 80%;
+        padding: 20px;
+    }
+
+th
+    {
+        background-color: black;
+        color: ghostwhite;
+    }
+
+tr  
+    {
+        background-color: darkgrey;
+    }
+
+tr:nth-child(odd)
+    {
+        background-color:gainsboro;
+    }
+
+tr:hover 
+    {
+        background-color:yellow ;
+    }
